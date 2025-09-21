@@ -1,10 +1,8 @@
 const emojis = ["😀", "😂", "😍", "😎", "🤔"];
 const storageKey = "emojiVotes";
 
-// Завантажуємо попередні дані з localStorage
 let votes = JSON.parse(localStorage.getItem(storageKey)) || {};
 
-// Якщо голосів ще немає, ініціалізуємо всі з нуля
 emojis.forEach(e => {
     if (!(e in votes)) votes[e] = 0;
 });
